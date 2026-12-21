@@ -24,15 +24,6 @@ const sepolia: Chain = {
 export type L2Chain = Chain & { l1Chain?: Chain; blockExplorerApiUrl?: string; verificationApiUrl?: string };
 export const l2Chains: L2Chain[] = [
   {
-    id: 300,
-    name: "ZKsync Sepolia Testnet",
-    network: "zksync-sepolia",
-    rpcUrl: "https://sepolia.era.zksync.dev",
-    explorerUrl: "https://sepolia.explorer.zksync.io",
-    verificationApiUrl: "https://explorer.sepolia.era.zksync.dev",
-    l1Chain: sepolia,
-  },
-  {
     id: 312,
     name: "ZKsync Era Testnet",
     network: "zksync-era-testnet",
