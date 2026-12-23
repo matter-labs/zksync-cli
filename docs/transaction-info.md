@@ -20,7 +20,7 @@ The `npx zksync-cli transaction info` command is designed to fetch and display d
 You do not need to specify options bellow, you will be prompted to enter them if they are not specified.
 
 - `--tx <transaction hash>`: Specify the transaction hash to query.
-- `--chain <chain-name>`: Select the chain to use (e.g., `zksync-mainnet`, `zksync-sepolia`).
+- `--chain <chain-name>`: Select the chain to use (e.g., `zksync-mainnet`, `zksync-era-testnet`).
 - `--rpc <url>`: Provide RPC URL instead of selecting a chain
 - `--full`: Show all available transaction data for comprehensive insights.
 - `--raw`: Display the raw JSON response from the node.
@@ -43,7 +43,7 @@ npx zksync-cli transaction info
 
 You will be prompted to select a chain and transaction hash.
 ```bash
-? Chain to use: ZKsync Sepolia Testnet
+? Chain to use: ZKsync Era Testnet
 ? Transaction hash: 0x2547ce8219eb7ed5d73e68673b0e4ded83afc732a6c651d43d9dc49bb2f13d40
 ```
 

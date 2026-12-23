@@ -24,7 +24,7 @@ The `npx zksync-cli contract read` command executes read-only methods on contrac
 ### Read Options
 You do not need to specify options bellow, you will be prompted to enter them if they are not specified.
 
-- `--chain <chain-name>`: Select the chain to use (e.g., `zksync-mainnet`, `zksync-sepolia`).
+- `--chain <chain-name>`: Select the chain to use (e.g., `zksync-mainnet`, `zksync-era-testnet`).
 - `--rpc <url>`: Provide RPC URL instead of selecting a chain
 - `--contract <address>`: Specify contract's address
 - `--method <method-signature>`: Defines the contract method to interact with
@@ -73,7 +73,7 @@ npx zksync-cli contract read
 ```
 You will be prompted to select a chain, contract address, and method.
 ```bash
-? Chain to use: ZKsync Sepolia Testnet
+? Chain to use: ZKsync Era Testnet
 ? Contract address: 0x45E6dC995113fd3d1A3b1964493105B9AA9a9A42
 ```
 
@@ -116,7 +116,7 @@ Finally, you will be asked the **method output** type to decode the response. Yo
 **Tip**: after running command with prompts you will see a full command with all the options that you can copy and use later to quickly run the same command again. For example:
 ```bash
 npx zksync-cli contract read \
-  --chain "zksync-sepolia" \
+  --chain "zksync-era-testnet" \
   --contract "0x45E6dC995113fd3d1A3b1964493105B9AA9a9A42" \
   --method "balanceOf(address)" \
   --args "0xa1cf087DB965Ab02Fb3CFaCe1f5c63935815f044" \
@@ -135,7 +135,7 @@ npx zksync-cli contract write
 ```
 You will be prompted to select a chain, contract address, and method.
 ```bash
-? Chain to use: ZKsync Sepolia Testnet
+? Chain to use: ZKsync Era Testnet
 ? Contract address: 0x45E6dC995113fd3d1A3b1964493105B9AA9a9A42
 ```
 
@@ -175,7 +175,7 @@ When submitted a contract call will be made and you'll see the transaction hash
 **Tip**: after running command with prompts you will see a full command with all the options that you can copy and use later to quickly run the same command again. For example:
 ```bash
 npx zksync-cli contract write \
-  --chain "zksync-sepolia" \
+  --chain "zksync-era-testnet" \
   --contract "0x45E6dC995113fd3d1A3b1964493105B9AA9a9A42" \
   --method "transfer(address to, uint256 amount)" \
   --args "0x45E6dC995113fd3d1A3b1964493105B9AA9a9A42" "1"
